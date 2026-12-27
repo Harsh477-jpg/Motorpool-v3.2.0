@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE properties SYSTEM 'http://java.sun.com/dtd/properties.dtd'>
+<properties>
+    <!-- Its own small database. The fleet app keeps the history, so this holds little that matters. -->
+    <entry key='database.driver'>org.h2.Driver</entry>
+    <entry key='database.url'>jdbc:h2:./data/database</entry>
+    <entry key='database.user'>sa</entry>
+    <entry key='database.password'></entry>
+
+    <!-- New trackers are accepted at once. The fleet app then offers them for linking under Settings. -->
+    <entry key='database.registerUnknown'>true</entry>
+    <entry key='database.registerUnknown.regex'>[A-Za-z0-9_-]{5,40}</entry>
+
+    <!-- Pass every position on to the fleet app, and try again if it is restarting. The key comes from .env -->
+    <entry key='forward.type'>json</entry>
+    <entry key='forward.url'>http://api:8000/api/gateway/traccar</entry>
+    <entry key='forward.retry.enable'>true</entry>
+    <entry key='forward.retry.delay'>1000</entry>
+    <entry key='forward.retry.count'>10</entry>
+    <entry key='forward.retry.limit'>5000</entry>
+</properties>

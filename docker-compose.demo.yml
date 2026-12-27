@@ -1,0 +1,37 @@
+# Looks around with 12 made-up vehicles and an inbox that catches every email. Put nothing real in it: everyone knows its password.
+#   docker compose -f docker-compose.yml -f docker-compose.demo.yml up --build
+# The app is at http://localhost:8090 and the inbox at http://localhost:8025. It has its own database, apart from the real one.
+name: motorpool-demo
+
+services:
+  api:
+    environment: &demo
+      DEMO_DATA: "true"
+      SECRET_KEY: ""
+      PUBLIC_URL: http://localhost:8090
+      SMTP_HOST: mail
+      SMTP_PORT: "1025"
+      SMTP_USER: ""
+      SMTP_PASSWORD: ""
+      SMTP_FROM: motorpool@example.com
+      SMTP_SECURITY: none
+
+  # Pretends to be the trackers of the made-up vehicles
+  simulator:
+    build: ./backend
+    restart: unless-stopped
+    command: ["python", "-m", "app.simulator"]
+    environment:
+      <<: *demo
+      DATABASE_URL: mysql+pymysql://motorpool:${MYSQL_PASSWORD:-motorpool}@db:3306/motorpool?charset=utf8mb4
+      FLEET_TIMEZONE: ${FLEET_TIMEZONE:-Asia/Kolkata}
+      API_URL: http://api:8000
+    depends_on: [api]
+
+  mail:
+    image: axllent/mailpit:latest
+    restart: unless-stopped
+    ports: ["127.0.0.1:8025:8025"]
+
+  web:
+    ports: !override ["127.0.0.1:8090:80"]
