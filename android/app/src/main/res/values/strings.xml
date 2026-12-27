@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Motorpool</string>
+    <string name="shortcut_trip">Share a trip</string>
+    <string name="shortcut_address">Change address</string>
+
+    <string name="connect_title">Connect to your fleet</string>
+    <string name="connect_text">Enter your company\'s Motorpool address. Drivers can paste the whole link from their fleet manager.</string>
+    <string name="connect_label">Address or link</string>
+    <string name="connect_hint">fleet.yourcompany.in</string>
+    <string name="connect">Connect</string>
+    <string name="connecting">Connecting…</string>
+    <string name="cancel">Cancel</string>
+    <string name="connect_open">This address has no encryption, so use it only for a test on your own network.</string>
+    <string name="bad_empty">Enter an address, such as fleet.yourcompany.in</string>
+    <string name="bad_address">That is not an address the app can use. Write it like fleet.yourcompany.in</string>
+    <string name="bad_http">Addresses on the internet must start with https://, or others could read your password. Only an office network may use http://</string>
+    <string name="bad_link">That link is not complete. Copy it again from the message.</string>
+    <string name="no_answer">Could not reach %1$s. Check the address and your connection.</string>
+    <string name="no_trust">%1$s has no valid security certificate, so the app did not connect.</string>
+    <string name="not_motorpool">%1$s answered, but it is not a Motorpool site.</string>
+
+    <string name="site_ask">Connect to %1$s?</string>
+    <string name="site_ask_text">You will enter your password there, so connect only to your own company\'s address.</string>
+
+    <string name="offline_title">Motorpool cannot be reached</string>
+    <string name="old_engine">This phone\'s web engine is out of date, so pages may stay empty. Update Android System WebView and Chrome in the Play Store.</string>
+    <string name="stopped_title">This page cannot be shown</string>
+    <string name="page_stopped">The page stopped working. Update Android System WebView in the Play Store if this happens again.</string>
+    <string name="retry">Try again</string>
+    <string name="change_address">Change address</string>
+    <string name="no_app">No app on this phone can open that.</string>
+    <string name="choose_file">Choose a photo or file</string>
+    <string name="downloading">Downloading %1$s</string>
+    <string name="downloaded">Saved %1$s in Downloads</string>
+    <string name="download_failed">Could not download %1$s. Try again.</string>
+
+    <string name="trip_title">Share your trip</string>
+    <string name="trip_none">Open the link or QR code from your fleet manager, and choose Open in the Motorpool app. You can also paste the link here.</string>
+    <string name="trip_ask">Share trips with %1$s?</string>
+    <string name="trip_ask_text">This link comes from %1$s. When you start a trip, that site sees where you are and how fast you drive. Accept only links from your own fleet manager.</string>
+    <string name="trip_accept">Accept</string>
+    <string name="trip_busy">End the current trip first, then open the new link again.</string>
+    <string name="trip_start">Start trip</string>
+    <string name="trip_end">End trip</string>
+    <string name="trip_idle">While a trip is on, your fleet manager sees your location, route and speed. Nothing is shared after you end it.</string>
+    <string name="trip_on">Sharing your location. You can switch the screen off or use other apps.</string>
+    <string name="trip_waiting">Waiting for the first GPS reading. It helps to be outdoors or near a window.</string>
+    <string name="trip_last">Last reading at %1$s</string>
+    <string name="trip_speed">%1$d km/h</string>
+    <string name="trip_site">Shared with %1$s</string>
+    <string name="trip_other">Use another link</string>
+    <string name="trip_dashboard">Open the fleet website</string>
+    <string name="notice_intro">Before your first trip, please read this.</string>
+    <string name="notice_accept">I have read this and accept</string>
+    <string name="notice_saved">This is saved with today\'s date.</string>
+    <string name="notice_saved_for">This is saved for %1$s, with today\'s date.</string>
+    <string name="notice_failed">That could not be saved. Check your connection and try again.</string>
+    <string name="notice_offline">Connect to the internet once, so that you can read the notice before your first trip.</string>
+    <plurals name="queue">
+        <item quantity="one">%1$d reading is waiting for a signal.</item>
+        <item quantity="other">%1$d readings are waiting for a signal.</item>
+    </plurals>
+    <string name="need_location">Motorpool needs your precise location while a trip is on. Choose Allow, with Precise switched on.</string>
+    <string name="open_settings">Open the app\'s settings</string>
+    <string name="problem_key">This link no longer works. Ask your fleet manager for a new one.</string>
+    <string name="problem_refused">This vehicle cannot be tracked. Ask your fleet manager.</string>
+    <string name="problem_off">Location is switched off on this phone. Switch it on to share your trip.</string>
+    <string name="problem_mock">Another app is giving this phone a false location. Switch that app off. Your fleet manager has been told.</string>
+    <string name="problem_stopped">Android stopped the trip. Tap to continue it.</string>
+    <string name="channel_trip">Trip in progress</string>
+    <string name="notice_title">Trip in progress</string>
+    <string name="notice_text">Your fleet manager sees your location</string>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The address that the app opens at once. build.sh fills it in:  SITE=https://fleet.yourcompany.in -->
+    <string name="site" translatable="false"></string>
+</resources>

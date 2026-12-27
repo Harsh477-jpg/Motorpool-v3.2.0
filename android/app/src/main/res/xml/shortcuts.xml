@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="trip" android:icon="@drawable/ic_arrow_blue" android:shortcutShortLabel="@string/shortcut_trip">
+        <intent android:action="android.intent.action.MAIN" android:targetPackage="app.motorpool.fleet" android:targetClass="app.motorpool.fleet.TripActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="address" android:icon="@drawable/ic_arrow_blue" android:shortcutShortLabel="@string/shortcut_address">
+        <intent android:action="app.motorpool.fleet.ADDRESS" android:targetPackage="app.motorpool.fleet" android:targetClass="app.motorpool.fleet.MainActivity" />
+    </shortcut>
+</shortcuts>
